@@ -294,7 +294,7 @@ export default function Admin() {
                     {/* Renderiza as reservas vindas do aluno pendentes de aprovação */}
                     {abaAtiva === 'pendentes' && reservasPendentesFiltradas.map(res => (
                       <tr key={res.id}>
-                        <td style={estilos.tabelaCelula}><b>{res.nome}</b> <span style={{fontSize: '11px', color:'#0ea5e9', display:'block'}}>📅 Horário: {res.horario}</span></td>
+                        <td style={estilos.tabelaCelula}><b>{res.nome}</b> <span style={{fontSize: '11px', color:'#0ea5e9', display:'block'}}> Horário: {res.horario}</span></td>
                         <td style={estilos.tabelaCelula}>{res.matricula}</td>
                         <td style={estilos.tabelaCelula}>{res.curso}</td>
                         <td style={{ ...estilos.tabelaCelula, color: '#0ea5e9', fontWeight: '600' }}> {/* <-- Cor alterada para o mesmo azul padrão */}
@@ -320,7 +320,7 @@ export default function Admin() {
                         <td style={estilos.tabelaCelula}>
                           <b>{aluno.nome}</b>
                           {abaAtiva === 'pendentes' && aluno.horario && (
-                            <span style={{fontSize: '11px', color:'#0ea5e9', display:'block'}}>📅 Horário: {aluno.horario}</span>
+                            <span style={{fontSize: '11px', color:'#0ea5e9', display:'block'}}> Horário: {aluno.horario}</span>
                           )}
                         </td>
                         <td style={estilos.tabelaCelula}>{aluno.matricula}</td>
